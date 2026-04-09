@@ -1,0 +1,20 @@
+{
+  "name": "beehiiv-subscriber-tagger",
+  "description": "Firebase Function: auto-tags Beehiiv subscribers based on referring article or signup form selection",
+  "scripts": {
+    "test": "jest --testPathPattern='__tests__'",
+    "serve": "firebase emulators:start --only functions",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": { "node": "20" },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^12.7.0",
+    "firebase-functions": "^6.3.2"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "private": true
+}
