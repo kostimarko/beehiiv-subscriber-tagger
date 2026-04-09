@@ -13,7 +13,7 @@ Firebase Function that auto-tags Beehiiv subscribers based on the article they s
 
 ## Deploy to Firebase
 
-[![Open in Cloud Shell](https://gstatic.com/cloudssh/images/open-btn.svg)](https://ssh.cloud.google.com/cloudshell/editor?cloudshell_git_repo=https://github.com/OWNER/beehiiv-subscriber-tagger&cloudshell_tutorial=tutorial.md)
+[![Open in Cloud Shell](https://gstatic.com/cloudssh/images/open-btn.svg)](https://ssh.cloud.google.com/cloudshell/editor?cloudshell_git_repo=https://github.com/kostimarko/beehiiv-subscriber-tagger&cloudshell_tutorial=tutorial.md)
 
 **Before you click:** You'll need a Google account and a Firebase project on the [Blaze (pay-as-you-go) plan](https://firebase.google.com/pricing). Cloud Functions won't deploy on the free tier.
 
@@ -40,6 +40,7 @@ firebase functions:secrets:set BEEHIIV_PUBLICATION_ID
 ```
 
 Values to use (see `.env.example` for the expected format):
+
 - `BEEHIIV_WEBHOOK_SECRET` — from Beehiiv webhook settings, starts with `whsec_`
 - `BEEHIIV_API_KEY` — from Beehiiv API settings
 - `BEEHIIV_PUBLICATION_ID` — your publication ID, starts with `pub_`
